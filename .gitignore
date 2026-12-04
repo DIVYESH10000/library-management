@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+## They help prevent accidental commits of environment files and logs
+.env
+*.log
